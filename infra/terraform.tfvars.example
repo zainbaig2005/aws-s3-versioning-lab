@@ -1,0 +1,4 @@
+aws_account_id = "111122223333"
+aws_region     = "us-east-1"
+lab_bucket     = "versioning-lab-replace-with-unique-suffix"
+create_trail   = false

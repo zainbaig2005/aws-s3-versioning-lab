@@ -1,0 +1,17 @@
+{
+  "version": "0",
+  "id": "00000000-0000-4000-8000-000000000001",
+  "source": "aws.s3",
+  "detail-type": "AWS API Call via CloudTrail",
+  "account": "111122223333",
+  "region": "us-east-1",
+  "time": "2025-01-01T00:00:00Z",
+  "resources": [],
+  "detail": {
+    "eventSource": "s3.amazonaws.com",
+    "eventName": "CreateBucket",
+    "eventID": "00000000-0000-4000-8000-000000000002",
+    "eventTime": "2025-01-01T00:00:00Z",
+    "requestParameters": {"bucketName": "versioning-lab-example-1234"}
+  }
+}
